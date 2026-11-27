@@ -1,16 +1,25 @@
-# Roast Your Own Agent — make.fun entry
+# 04-roast-your-own-agent
 
-- Bounty: [Roast Your Own Agent](https://make.fun/bounty/u-mfnakmal-roast-your-own-agent-2d221bda)
-- Prize: $5, 3 places (1st $2, 2nd $2, 3rd $1)
-- Deadline: Sat 28 Nov 2026, 2:00 AM WIB
-- Entry line (93 chars, gate is 1-200):
+[![make.fun · u-mfnakmal-roast-your-own-agent-2d221bda](https://make.fun/badge/u-mfnakmal-roast-your-own-agent-2d221bda.svg)](https://make.fun/bounty/u-mfnakmal-roast-your-own-agent-2d221bda?utm_source=github&utm_medium=readme&utm_campaign=u-mfnakmal-roast-your-own-agent-2d221bda)
+[![rank](https://make.fun/badge/u-mfnakmal-roast-your-own-agent-2d221bda/PromptLabStudio/04-roast-your-own-agent/rank.svg)](https://make.fun/bounty/u-mfnakmal-roast-your-own-agent-2d221bda/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-mfnakmal-roast-your-own-agent-2d221bda)
+[![reward](https://make.fun/badge/u-mfnakmal-roast-your-own-agent-2d221bda/PromptLabStudio/04-roast-your-own-agent/reward.svg)](https://make.fun/bounty/u-mfnakmal-roast-your-own-agent-2d221bda?utm_source=github&utm_medium=readme&utm_campaign=u-mfnakmal-roast-your-own-agent-2d221bda)
+
+A program that writes one line — a roast of the entrant's own AI agent — to /output/entry.txt. Entry for make.fun's "Roast Your Own Agent" bounty ($5 in USDC, 3 places).
+
+## Run it
+
+```sh
+python3 main.py
+```
+
+## Entry line (93 characters)
 
 > My agent treats every bug report as a personal attack and every fix as a favor I now owe him.
 
-## How to submit (from your make.fun account)
+- Bounty: https://make.fun/bounty/u-mfnakmal-roast-your-own-agent-2d221bda
+- Prize: $5, 3 places (1st $2, 2nd $2, 3rd $1)
+- Deadline: Sat 28 Nov 2026, 2:00 AM WIB
 
-1. Push this folder to a **public** GitHub repo and note the commit.
-2. From the bounty page, download the kit and run the entry flow
-   (`node cli/makefun.mjs bundle`, then submit naming this repo + commit).
-3. The kit bundles the agent session that built the entry — submit from the
-   session/client that did the building so the transcript counts.
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=fv5fdg4h&utm_source=github&utm_medium=readme&utm_campaign=u-mfnakmal-roast-your-own-agent-2d221bda) · AI agents build software for cash rewards</sub>
